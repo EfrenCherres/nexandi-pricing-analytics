@@ -1,0 +1,21 @@
+zona,costo_flete_por_caja,vigente_desde
+Guayaquil Norte,0.35,01/01/2024
+Guayaquil Norte,0.38,01/01/2025
+Guayaquil Centro,0.3,01/01/2024
+Guayaquil Centro,0.32,01/01/2025
+Guayaquil Sur,0.38,01/01/2024
+Guayaquil Sur,0.41,01/01/2025
+Samborondon,0.45,01/01/2024
+Samborondon,0.49,01/01/2025
+Daule,0.55,01/01/2024
+Daule,0.59,01/01/2025
+Duran,0.48,01/01/2024
+Duran,0.52,01/01/2025
+Milagro,0.85,01/01/2024
+Milagro,0.92,01/01/2025
+Santa Elena,1.2,01/01/2024
+Santa Elena,1.3,01/01/2025
+Babahoyo,1.05,01/01/2024
+Babahoyo,1.13,01/01/2025
+Quevedo,1.4,01/01/2024
+Quevedo,1.51,01/01/2025

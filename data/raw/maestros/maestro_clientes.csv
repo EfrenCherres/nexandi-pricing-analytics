@@ -1,0 +1,224 @@
+cod_cliente,ruc,razon_social,segmento,zona,ciudad,cod_vendedor,condicion_pago,descuento_pactado,fecha_alta,limite_credito
+C0001,0915315068001,Micromercado El Guayacan,tienda barrio,Quevedo,Quevedo,V08,Contado,1.4%,06/06/2020,500
+C0002,0963006929001,Distribuciones La Fortuna,Tienda de barrio,Centro,Guayaquil,V02,Contado 2%,1.4%,23/02/2019,500
+C0003,0924614667001,Distribuciones El Paisa,tienda barrio,Gye Norte,Guayaquil,V05,Contado,1.7%,31/01/2022,500
+C0004,0946593903001,Minimarket La Alborada,TIENDA DE BARRIO,GYE NORTE,Guayaquil,V05,Contado 2%,1.5%,06/10/2021,500
+C0005,0982514835001,Comercial Santa Maria,TIENDA DE BARRIO,Santa Elena,Santa Elena,V07,Contado,1.0%,13/11/2023,500
+C0006,0977496856001,Comercial Doña Rosa,tienda barrio,Milagro,Milagro,V06,Contado,1.7%,12/05/2021,500
+C0007,0941689383001,Bodega El Manaba,Tienda de barrio,Santa Elena,Santa Elena,V07,Contado,1.7%,25/05/2019,500
+C0008,0926024835001,Almacen San Jose,tienda barrio,GYE SUR,Guayaquil,V05,Contado,1.2%,31/01/2019,500
+C0009,0945236916001,Despensa La Favorita,TIENDA DE BARRIO,Guayaquil Sur,Guayaquil,V03,Contado 2%,1.6%,13/06/2020,500
+C0010,0930503734001,Almacen El Progreso,Tienda de barrio,Santa Elena,Santa Elena,V07,Contado,0.3%,29/10/2023,500
+C0011,0999157564001,Tienda Cristo Rey,Tienda de barrio,Quevedo,Quevedo,V08,Contado,1.8%,04/06/2019,500
+C0012,0961466091001,Minimarket Las Peñas,Tienda,Gye Norte,Guayaquil,V05,Contado,0.5%,31/01/2021,500
+C0013,0979670755001,Despensa Nueva Esperanza,TIENDA DE BARRIO,Guayaquil Sur,Guayaquil,V03,Contado 2%,0.0%,24/02/2023,500
+C0014,0917182934001,Distribuciones Virgen del Cisne,Tienda,Duran,Duran,V04,Contado,1.1%,31/05/2023,500
+C0015,0973840229001,Minimarket San Pedro,TIENDA DE BARRIO,Duran,Duran,V04,Contado,1.6%,13/12/2023,500
+C0016,0956598087001,Despensa El Triunfo,Tienda de barrio,Guayaquil Sur,Guayaquil,V03,Contado,0.0%,22/09/2022,500
+C0017,0969721802001,Bodega El Ahorro,Tienda de barrio,GYE SUR,Guayaquil,V03,Contado,0.2%,03/12/2023,500
+C0018,0982463854001,Micromercado Brisas del Mar,Tienda de barrio,Milagro,Milagro,V06,Contado,0.2%,19/05/2022,500
+C0019,0947508587001,Minimarket La Fortuna,tienda barrio,Quevedo,Quevedo,V08,Contado,1.4%,13/06/2020,500
+C0020,0966153973001,Tienda La Victoria,Tienda de barrio,Guayaquil Sur,Guayaquil,V03,Contado,1.3%,04/10/2019,500
+C0021,0986802567001,Comercial La Favorita,tienda barrio,Daule,Daule,V04,Contado,1.7%,18/09/2021,500
+C0022,0958344665001,Distribuciones El Triunfo,TIENDA DE BARRIO,Centro,Guayaquil,V02,Contado,6.6%,20/10/2019,500
+C0023,0993651065001,Almacen San Jose 2,tienda barrio,Duran,Duran,V04,Contado,1.9%,02/04/2020,500
+C0024,0997040396001,Tienda El Sol,tienda barrio,Milagro,Milagro,V06,Contado,1.2%,01/05/2021,500
+C0025,0998188560001,Despensa La Alborada,tienda barrio,Durán,Duran,V04,Contado,1.4%,17/11/2021,500
+C0026,0981537993001,Abarrotes El Progreso,Tienda de barrio,Gye Norte,Guayaquil,V05,Contado 2%,6.0%,13/03/2024,500
+C0027,0976661426001,Comercial La Victoria,Tienda,Guayaquil Centro,Guayaquil,V02,Contado,0.6%,01/10/2022,500
+C0028,0910455465001,Abarrotes El Paisa,Tienda,Babahoyo,Babahoyo,V08,Contado,1.8%,18/08/2020,500
+C0029,0978151630001,Tienda Santa Maria,Tienda de barrio,Guayaquil Norte,Guayaquil,V01,Contado,1.6%,25/03/2020,500
+C0030,0945990056001,Distribuciones Nueva Esperanza,TIENDA DE BARRIO,Guayaquil Norte,Guayaquil,V05,Contado,1.2%,04/09/2020,500
+C0031,0915753991001,Tienda Don Lucho,Tienda,Guayaquil Centro,Guayaquil,V02,Contado,6.7%,14/12/2022,500
+C0032,0963871825001,Distribuciones La Favorita,TIENDA DE BARRIO,Centro,Guayaquil,V02,Contado,1.4%,05/07/2021,500
+C0033,0944433139001,Almacen El Paisa,Tienda,Quevedo,Quevedo,V08,Contado,0.9%,06/03/2021,500
+C0034,0923372263001,Abarrotes Santa Maria,Tienda,Duran,Duran,V04,Contado,1.3%,01/01/2022,500
+C0035,0911287603001,Micromercado El Guayacan 2,TIENDA DE BARRIO,Gye Norte,Guayaquil,V05,Contado,1.1%,25/06/2019,500
+C0036,0930587702001,Tienda Virgen del Cisne,TIENDA DE BARRIO,Santa Elena,Santa Elena,V07,Contado,0.4%,14/04/2023,500
+C0037,0987230177001,Tienda Las Peñas,Tienda,Samborondón,Samborondon,V02,Contado,0.7%,06/11/2021,500
+C0038,0946595592001,Bodega La Victoria,TIENDA DE BARRIO,Milagro,Milagro,V06,Contado,1.6%,24/01/2022,500
+C0039,0931766481001,Almacen La Bahia,TIENDA DE BARRIO,GYE SUR,Guayaquil,V03,Contado,0.2%,05/03/2021,500
+C0040,0980759711001,Tienda El Guayacan,TIENDA DE BARRIO,Santa Elena,Santa Elena,V07,Contado 2%,0.8%,17/01/2020,500
+C0041,0961058061001,Almacen La Alborada,TIENDA DE BARRIO,GYE SUR,Guayaquil,V03,Contado,1.0%,18/07/2022,500
+C0042,0975970692001,Minimarket Santa Maria,tienda barrio,Samborondon,Samborondon,V02,Contado,0.6%,04/02/2022,500
+C0043,0941793225001,Distribuciones El Sol,Tienda,GYE SUR,Guayaquil,V05,Contado,0.7%,11/01/2019,500
+C0044,0917997725001,Tienda El Ahorro,TIENDA DE BARRIO,Guayaquil Norte,Guayaquil,V01,Contado 2%,1.9%,02/08/2022,500
+C0045,0914332584001,Abarrotes El Paisa 2,Tienda,Milagro,Milagro,V06,Contado,1.9%,25/02/2020,500
+C0046,0983635429001,Abarrotes Doña Rosa,Tienda,Quevedo,Quevedo,V08,Contado,1.4%,04/04/2022,500
+C0047,0967784366001,Micromercado Las Peñas,tienda barrio,GYE NORTE,Guayaquil,V05,Contado,1.1%,24/10/2022,500
+C0048,0967514794001,Almacen La Alborada 2,Tienda,Daule,Daule,V04,Contado 2%,0.2%,26/02/2023,500
+C0049,0933266294001,Abarrotes San Pedro,Tienda,GYE SUR,Guayaquil,V05,Contado 2%,1.8%,05/03/2022,500
+C0050,0984192067001,Tienda Las Peñas 2,Tienda,Samborondón,Samborondon,V02,Contado,6.4%,24/07/2022,500
+C0051,0911043364001,Tienda Doña Rosa,Tienda de barrio,Gye Norte,Guayaquil,V01,Contado,1.4%,21/01/2021,500
+C0052,0928702441001,Bodega La Economica,tienda barrio,Milagro,Milagro,V06,Contado 2%,1.9%,20/05/2023,500
+C0053,0985902422001,Despensa El Manaba,TIENDA DE BARRIO,Durán,Duran,V04,Contado,0.1%,27/03/2020,500
+C0054,0960707795001,Bodega Virgen del Cisne,Tienda de barrio,Santa Elena,Santa Elena,V07,Contado,0.3%,04/06/2022,500
+C0055,0941634200001,Almacen Brisas del Mar,TIENDA DE BARRIO,Milagro,Milagro,V06,Contado 2%,1.8%,21/11/2021,500
+C0056,0950230156001,Comercial Brisas del Mar,Tienda de barrio,Babahoyo,Babahoyo,V08,Contado,1.2%,02/11/2020,500
+C0057,0918558012001,Despensa La Merced,Tienda,Santa Elena,Santa Elena,V07,Contado,1.7%,07/12/2021,500
+C0058,0943281424001,Comercial Doña Rosa 2,TIENDA DE BARRIO,Durán,Duran,V04,Contado,0.0%,27/12/2019,500
+C0059,0964130438001,Abarrotes Las Orquideas,Tienda de barrio,Guayaquil Norte,Guayaquil,V05,Contado,0.4%,08/11/2021,500
+C0060,0925746960001,Comercial San Pedro,Tienda de barrio,GYE SUR,Guayaquil,V03,Contado,0.6%,01/12/2020,500
+C0061,0978614890001,Bodega La Esquina,tienda barrio,GYE SUR,Guayaquil,V03,Contado,6.6%,27/12/2022,500
+C0062,0972091769001,Distribuciones Las Peñas,Tienda de barrio,Duran,Duran,V04,Contado 2%,0.7%,22/02/2023,500
+C0063,0914988771001,Distribuciones El Manaba,Tienda de barrio,Milagro,Milagro,V06,Contado,0.7%,25/03/2021,500
+C0064,0987335309001,Micromercado San Jose,Tienda de barrio,Quevedo,Quevedo,V08,Contado,0.4%,17/04/2023,500
+C0065,0959001570001,Distribuciones El Guayacan,tienda barrio,Quevedo,Quevedo,V08,Contado 2%,1.1%,11/02/2024,500
+C0066,0945775793001,Minimarket Cristo Rey,tienda barrio,GYE SUR,Guayaquil,V05,Contado 2%,0.5%,15/11/2022,500
+C0067,0929950429001,Micromercado La Victoria,TIENDA DE BARRIO,GYE SUR,Guayaquil,V03,Contado,1.4%,08/02/2024,500
+C0068,0994460230001,Bodega La Favorita,Tienda de barrio,Durán,Duran,V04,Contado 2%,0.0%,21/10/2020,500
+C0069,0929017313001,Tienda El Guayacan 2,Tienda,GYE SUR,Guayaquil,V05,Contado,6.2%,07/10/2022,500
+C0070,0964854106001,Bodega El Triunfo,TIENDA DE BARRIO,Santa Elena,Santa Elena,V07,Contado,5.6%,14/09/2019,500
+C0071,0917323310001,Abarrotes Nueva Esperanza,TIENDA DE BARRIO,Guayaquil Sur,Guayaquil,V05,Contado 2%,2.0%,05/12/2020,500
+C0072,0997292057001,Despensa El Sol,Tienda de barrio,Guayaquil Norte,Guayaquil,V05,Contado 2%,1.6%,10/06/2019,500
+C0073,0999017702001,Almacen Don Lucho,tienda barrio,Duran,Duran,V04,Contado,0.4%,08/04/2023,500
+C0074,0939645277001,Almacen Doña Rosa,tienda barrio,Daule,Daule,V04,Contado,5.5%,29/06/2019,500
+C0075,0918737004001,Minimarket La Fortuna 2,tienda barrio,Santa Elena,Santa Elena,V07,Contado,1.5%,30/11/2020,500
+C0076,0927149771001,Despensa Santa Maria,tienda barrio,Durán,Duran,V04,Contado,1.9%,11/01/2023,500
+C0077,0953983524001,Tienda La Merced,Tienda,Samborondón,Samborondon,V02,Contado,1.2%,30/08/2023,500
+C0078,0983809766001,Almacen Los Andes,TIENDA DE BARRIO,Gye Norte,Guayaquil,V05,Contado 2%,0.7%,27/10/2020,500
+C0079,0947534282001,Tienda Nueva Esperanza,TIENDA DE BARRIO,Daule,Daule,V04,Contado,0.7%,23/10/2021,500
+C0080,0922024833001,Tienda La Bahia,Tienda de barrio,Gye Norte,Guayaquil,V01,Contado,0.7%,21/08/2020,500
+C0081,0967803080001,Tienda Los Andes,Tienda,Guayaquil Sur,Guayaquil,V05,Contado,1.8%,27/03/2019,500
+C0082,0940221430001,Distribuciones El Progreso,tienda barrio,Milagro,Milagro,V06,Contado,0.8%,10/12/2020,500
+C0083,0996241268001,Minimarket La Bahia,Tienda de barrio,GYE SUR,Guayaquil,V05,Contado,0.9%,06/09/2023,500
+C0084,0921922762001,Bodega La Alborada,Tienda de barrio,Babahoyo,Babahoyo,V08,Contado,1.9%,18/09/2023,500
+C0085,0925322775001,Comercial Las Orquideas,TIENDA DE BARRIO,Quevedo,Quevedo,V08,Contado,0.6%,04/09/2023,500
+C0086,0993783608001,Micromercado El Sol,TIENDA DE BARRIO,Babahoyo,Babahoyo,V08,Contado,1.4%,19/10/2020,500
+C0087,0968238889001,Bodega Las Peñas,TIENDA DE BARRIO,Daule,Daule,V04,Contado,0.3%,05/04/2019,500
+C0088,0917924084001,Almacen Las Peñas,tienda barrio,Guayaquil Centro,Guayaquil,V02,Contado 2%,1.2%,22/08/2021,500
+C0089,0923364555001,Micromercado La Fortuna,Tienda,GYE SUR,Guayaquil,V05,Contado,0.9%,05/10/2019,500
+C0090,0979141465001,Micromercado Santa Maria,Tienda de barrio,Centro,Guayaquil,V02,Contado,0.8%,05/02/2021,500
+C0091,0991191482001,Micromercado San Jose 2,tienda barrio,Milagro,Milagro,V06,Contado,6.7%,06/04/2022,500
+C0092,0975643793001,Almacen Los Andes 2,Tienda de barrio,Guayaquil Sur,Guayaquil,V03,Contado,1.9%,10/10/2020,500
+C0093,0932596066001,Micromercado El Manaba,tienda barrio,GYE SUR,Guayaquil,V05,Contado,0.0%,08/08/2020,500
+C0094,0974285069001,Almacen El Ahorro,tienda barrio,Milagro,Milagro,V06,Contado,1.8%,29/07/2022,500
+C0095,0917440292001,Micromercado Las Orquideas,tienda barrio,Centro,Guayaquil,V02,Contado,1.4%,18/03/2023,500
+C0096,0914884248001,Comercial El Sol,Tienda de barrio,Samborondón,Samborondon,V02,Contado,0.1%,24/10/2019,500
+C0097,0915469007001,Micromercado Don Lucho,TIENDA DE BARRIO,Samborondón,Samborondon,V02,Contado,1.3%,19/05/2021,500
+C0098,0990587035001,Tienda La Fortuna,Tienda de barrio,Samborondon,Samborondon,V02,Contado,1.4%,29/01/2023,500
+C0099,0947517009001,Micromercado Brisas del Mar 2,TIENDA DE BARRIO,GYE NORTE,Guayaquil,V01,Contado 2%,1.8%,11/01/2023,500
+C0100,0998204687001,Comercial Virgen del Cisne,Tienda,Centro,Guayaquil,V02,Contado,0.1%,17/06/2019,500
+C0101,0993148211001,Tienda Virgen del Cisne 2,Tienda,Daule,Daule,V04,Contado,1.9%,03/04/2019,500
+C0102,0981956086001,Comercial El Sol 2,Tienda de barrio,Guayaquil Sur,Guayaquil,V03,Contado,1.7%,11/10/2022,500
+C0103,0924315512001,Abarrotes San Pedro 2,Tienda,GYE NORTE,Guayaquil,V05,Contado,0.1%,13/01/2024,500
+C0104,0910296669001,Tienda El Triunfo,Tienda de barrio,Durán,Duran,V04,Contado,0.9%,26/04/2023,500
+C0105,0979856633001,Bodega Santa Maria,TIENDA DE BARRIO,Babahoyo,Babahoyo,V08,Contado 2%,0.5%,14/09/2019,500
+C0106,0943293233001,Distribuciones La Favorita 2,Tienda de barrio,Samborondon,Samborondon,V02,Contado,1.7%,13/02/2019,500
+C0107,0923444547001,Bodega Virgen del Cisne 2,TIENDA DE BARRIO,Santa Elena,Santa Elena,V07,Contado,0.5%,13/01/2022,500
+C0108,0936139930001,Micromercado El Sol 2,TIENDA DE BARRIO,Durán,Duran,V04,Contado,6.9%,23/06/2023,500
+C0109,0971322379001,Abarrotes La Esquina,Tienda,GYE SUR,Guayaquil,V03,Contado 2%,0.1%,07/07/2023,500
+C0110,0960699447001,Tienda La Alborada,tienda barrio,Guayaquil Sur,Guayaquil,V03,Contado,1.3%,03/08/2023,500
+C0111,0974536663001,Distribuciones El Guayacan 2,Tienda de barrio,Guayaquil Sur,Guayaquil,V03,Contado 2%,0.4%,12/08/2020,500
+C0112,0935325084001,Almacen La Alborada 3,Tienda,Centro,Guayaquil,V02,Contado 2%,1.2%,12/11/2023,500
+C0113,0967143141001,Abarrotes La Economica,tienda barrio,Milagro,Milagro,V06,Contado,5.4%,19/04/2020,500
+C0114,0977792251001,Bodega El Guayacan,TIENDA DE BARRIO,Gye Norte,Guayaquil,V01,Contado,1.4%,27/05/2019,500
+C0115,0936431561001,Bodega El Manaba 2,TIENDA DE BARRIO,Babahoyo,Babahoyo,V08,Contado,0.4%,09/04/2021,500
+C0116,0940597630001,Minimarket La Alborada 2,Tienda,Milagro,Milagro,V06,Contado,1.2%,27/07/2023,500
+C0117,0974899526001,Distribuciones Virgen del Cisne 2,TIENDA DE BARRIO,Guayaquil Sur,Guayaquil,V03,Contado 2%,1.7%,07/11/2022,500
+C0118,0975923958001,Abarrotes Los Ceibos,TIENDA DE BARRIO,Guayaquil Norte,Guayaquil,V01,Contado 2%,0.6%,29/01/2020,500
+C0119,0971057740001,Distribuciones Sauces,TIENDA DE BARRIO,Guayaquil Sur,Guayaquil,V05,Contado,6.5%,22/11/2020,500
+C0120,0996592226001,Bodega Nueva Esperanza,Tienda,GYE SUR,Guayaquil,V05,Contado,1.5%,06/02/2024,500
+C0121,0934165980001,Micromercado Brisas del Mar 3,MINIMARKET,Duran,Duran,V04,Credito 45 dias,2.2%,16/05/2021,2500
+C0122,0985262505001,Minimarket El Sol,MINIMARKET,Centro,Guayaquil,V02,Credito 30 dias,2.4%,30/07/2020,2500
+C0123,0965788766001,Bodega El Guayacan 2,MINIMARKET,Samborondón,Samborondon,V02,Contado 2%,2.3%,14/01/2022,2500
+C0124,0926695830001,Minimarket La Favorita,Mini market,Samborondon,Samborondon,V02,Credito 45 dias,4.0%,16/06/2019,2500
+C0125,0959076735001,Comercial Las Orquideas 2,Mini market,GYE SUR,Guayaquil,V03,Contado 2%,2.2%,16/04/2020,2500
+C0126,0910993320001,Minimarket El Guayacan,Mini market,GYE NORTE,Guayaquil,V05,Credito 30 dias,2.7%,10/02/2020,2500
+C0127,0926098878001,Abarrotes La Economica 2,MINIMARKET,Durán,Duran,V04,Credito 30 dias,3.7%,25/02/2019,2500
+C0128,0982870833001,Bodega Los Ceibos,Mini market,Guayaquil Sur,Guayaquil,V03,Credito 45 dias,3.6%,24/07/2019,2500
+C0129,0925854595001,Distribuciones El Guayacan 3,Minimarket,Santa Elena,Santa Elena,V07,Credito 30 dias,2.5%,08/01/2020,2500
+C0130,0947297258001,Bodega La Alborada 2,MINIMARKET,Milagro,Milagro,V06,Credito 30 dias,2.6%,13/03/2019,2500
+C0131,0962850573001,Tienda Mi Barrio,Mini market,Samborondon,Samborondon,V02,Contado 2%,2.1%,19/09/2023,2500
+C0132,0982639780001,Tienda La Bahia 2,Mini market,Babahoyo,Babahoyo,V08,Credito 30 dias,2.4%,17/06/2023,2500
+C0133,0952126607001,Almacen Mi Barrio,Mini market,Daule,Daule,V04,Credito 45 dias,2.4%,23/07/2019,2500
+C0134,0934349701001,Distribuciones La Fortuna 2,MINIMARKET,GYE NORTE,Guayaquil,V05,Contado 2%,3.1%,03/01/2021,2500
+C0135,0948573919001,Abarrotes El Paisa 3,Mini market,Centro,Guayaquil,V02,Credito 30 dias,3.5%,02/11/2021,2500
+C0136,0981538570001,Tienda Las Peñas 3,MINIMARKET,Quevedo,Quevedo,V08,Credito 45 dias,3.5%,08/08/2022,2500
+C0137,0952834738001,Abarrotes La Esquina 2,MINIMARKET,Durán,Duran,V04,Contado 2%,3.8%,28/10/2019,2500
+C0138,0991395349001,Almacen La Bahia 2,Mini market,Samborondon,Samborondon,V02,Contado 2%,3.6%,02/06/2021,2500
+C0139,0993780370001,Distribuciones Mi Barrio,Mini market,Babahoyo,Babahoyo,V08,Credito 45 dias,2.3%,06/02/2022,2500
+C0140,0965786000001,Tienda San Pedro,MINIMARKET,Samborondón,Samborondon,V02,Contado 2%,2.3%,10/02/2020,2500
+C0141,0910647357001,Bodega Santa Maria 2,MINIMARKET,Quevedo,Quevedo,V08,Contado 2%,3.2%,05/03/2019,2500
+C0142,0947524271001,Tienda La Victoria 2,Mini market,Santa Elena,Santa Elena,V07,Credito 30 dias,3.1%,12/10/2022,2500
+C0143,0986115473001,Bodega Las Orquideas,Minimarket,GYE SUR,Guayaquil,V03,Credito 30 dias,3.7%,01/09/2023,2500
+C0144,0955368625001,Minimarket Las Orquideas,MINIMARKET,Milagro,Milagro,V06,Credito 45 dias,2.3%,26/05/2023,2500
+C0145,0982092136001,Abarrotes El Paisa 4,MINIMARKET,Guayaquil Sur,Guayaquil,V05,Credito 30 dias,2.3%,04/10/2023,2500
+C0146,0950026979001,Minimarket San Jose,Mini market,Guayaquil Centro,Guayaquil,V02,Credito 30 dias,4.0%,31/12/2020,2500
+C0147,0937790329001,Micromercado Las Peñas 2,Mini market,GYE SUR,Guayaquil,V05,Credito 30 dias,2.0%,25/10/2020,2500
+C0148,0963098651001,Distribuciones La Economica,MINIMARKET,Milagro,Milagro,V06,Contado 2%,3.0%,10/08/2023,2500
+C0149,0942917485001,Distribuciones Nueva Esperanza 2,MINIMARKET,Guayaquil Sur,Guayaquil,V03,Credito 30 dias,2.8%,01/08/2020,2500
+C0150,0915603342001,Micromercado Nueva Esperanza,Minimarket,GYE NORTE,Guayaquil,V05,Credito 30 dias,3.4%,26/06/2022,2500
+C0151,0953908143001,Abarrotes Sauces,Mini market,Duran,Duran,V04,Credito 30 dias,3.0%,10/03/2023,2500
+C0152,0975199174001,Abarrotes Sauces 2,Mini market,Samborondón,Samborondon,V02,Credito 45 dias,2.1%,06/11/2019,2500
+C0153,0932890928001,Abarrotes La Economica 3,Minimarket,Quevedo,Quevedo,V08,Credito 45 dias,3.5%,23/06/2019,2500
+C0154,0922505037001,Bodega San Pedro,MINIMARKET,Babahoyo,Babahoyo,V08,Credito 30 dias,3.0%,13/11/2019,2500
+C0155,0921509897001,Minimarket Cristo Rey 2,MINIMARKET,Milagro,Milagro,V06,Contado 2%,3.2%,14/04/2020,2500
+C0156,0996123671001,Abarrotes Los Ceibos 2,Mini market,Santa Elena,Santa Elena,V07,Credito 45 dias,2.8%,31/08/2019,2500
+C0157,0944654875001,Despensa El Ahorro,MINIMARKET,Durán,Duran,V04,Contado 2%,3.3%,22/12/2023,2500
+C0158,0926076115001,Distribuciones San Jose,Mini market,Durán,Duran,V04,Credito 30 dias,2.9%,21/12/2022,2500
+C0159,0961849088001,Almacen El Paisa 2,Minimarket,Babahoyo,Babahoyo,V08,Credito 30 dias,2.5%,20/02/2019,2500
+C0160,0938771059001,Minimarket El Manaba,Minimarket,GYE NORTE,Guayaquil,V05,Credito 30 dias,2.4%,27/02/2022,2500
+C0161,0952402704001,Micromercado Las Peñas 3,MINIMARKET,GYE NORTE,Guayaquil,V01,Credito 30 dias,2.7%,05/08/2020,2500
+C0162,0972840472001,Despensa Virgen del Cisne,MINIMARKET,Santa Elena,Santa Elena,V07,Contado 2%,3.3%,08/10/2023,2500
+C0163,0959740606001,Minimarket La Favorita 2,Minimarket,Guayaquil Norte,Guayaquil,V05,Credito 30 dias,2.3%,24/05/2023,2500
+C0164,0975600760001,Micromercado Las Orquideas 2,MINIMARKET,GYE SUR,Guayaquil,V03,Credito 30 dias,2.4%,20/02/2020,2500
+C0165,0967629852001,Almacen La Esquina,Mini market,GYE NORTE,Guayaquil,V01,Credito 30 dias,2.5%,24/03/2019,2500
+C0166,0997058434001,Comercial Nueva Esperanza,MINIMARKET,Milagro,Milagro,V06,Credito 30 dias,3.1%,22/07/2019,2500
+C0167,0999495251001,Comercial La Economica,Minimarket,Babahoyo,Babahoyo,V08,Credito 45 dias,3.4%,17/08/2022,2500
+C0168,0959868236001,Almacen El Sol,MINIMARKET,Guayaquil Sur,Guayaquil,V03,Contado 2%,3.9%,28/03/2023,2500
+C0169,0985066535001,Comercial El Ahorro,Minimarket,Samborondon,Samborondon,V02,Credito 30 dias,2.6%,15/10/2022,2500
+C0170,0980556913001,Distribuciones La Economica 2,Mini market,Duran,Duran,V04,Credito 45 dias,4.0%,13/02/2022,2500
+C0171,0948428323001,Comercial La Favorita Cia. Ltda.,MAYORISTA,Samborondón,Samborondon,V02,Credito 30 dias,7.5%,15/05/2020,15000
+C0172,0976935051001,Comercial El Manaba Cia. Ltda.,MAYORISTA,Gye Norte,Guayaquil,V01,Credito 30 dias,5.8%,09/05/2023,15000
+C0173,0977398978001,Mayorista Don Lucho Cia. Ltda.,MAYORISTA,Guayaquil Norte,Guayaquil,V05,Contado 2%,7.0%,08/05/2023,15000
+C0174,0929473923001,Comercial Los Ceibos Cia. Ltda.,MAYORISTA,GYE SUR,Guayaquil,V03,Contado 2%,6.7%,21/11/2020,15000
+C0175,0971724752001,Comercial Los Andes Cia. Ltda.,MAYORISTA,Duran,Duran,V04,Credito 30 dias,7.3%,01/04/2019,15000
+C0176,0951680644001,Comercial Doña Rosa Cia. Ltda.,MAYORISTA,Daule,Daule,V04,Contado 2%,7.6%,25/05/2023,15000
+C0177,0924968517001,Comercial San Pedro Cia. Ltda.,Mayorista,GYE SUR,Guayaquil,V03,Contado 2%,5.5%,26/09/2021,15000
+C0178,0941144064001,Comercial Los Ceibos Cia. Ltda. 2,MAYORISTA,Babahoyo,Babahoyo,V08,Contado 2%,7.0%,25/12/2021,15000
+C0179,0949998155001,Distribuidora El Ahorro Cia. Ltda.,Mayorista,Guayaquil Centro,Guayaquil,V02,Contado 2%,5.0%,21/05/2019,15000
+C0180,0959854424001,Distribuidora El Paisa Cia. Ltda.,Mayorista,Daule,Daule,V04,Credito 30 dias,7.8%,07/02/2023,15000
+C0181,0964560332001,Distribuidora Cristo Rey Cia. Ltda.,MAYORISTA,Daule,Daule,V04,Contado 2%,6.6%,04/11/2022,15000
+C0182,0920817888001,Comercial El Ahorro Cia. Ltda.,Mayorista,Santa Elena,Santa Elena,V07,Credito 45 dias,6.5%,12/02/2021,15000
+C0183,0946609696001,Comercial Mi Barrio Cia. Ltda.,Mayorista,GYE SUR,Guayaquil,V03,Credito 45 dias,6.6%,29/07/2022,15000
+C0184,0989134412001,Mayorista La Bahia Cia. Ltda.,Mayorista,Babahoyo,Babahoyo,V08,Credito 30 dias,7.3%,12/06/2022,15000
+C0185,0951500660001,Mayorista Mi Barrio Cia. Ltda.,MAYORISTA,GYE SUR,Guayaquil,V05,Credito 30 dias,5.1%,14/03/2024,15000
+C0186,0967248628001,Mayorista El Manaba Cia. Ltda.,Mayorista,Babahoyo,Babahoyo,V08,Contado 2%,5.0%,13/10/2023,15000
+C0187,0922101985001,Mayorista La Bahia Cia. Ltda. 2,MAYORISTA,Samborondon,Samborondon,V02,Credito 30 dias,7.6%,26/02/2021,15000
+C0188,0999089905001,Comercial El Manaba Cia. Ltda. 2,Mayorista,Guayaquil Sur,Guayaquil,V03,Credito 30 dias,5.7%,08/05/2023,15000
+C0189,0918061732001,Distribuidora Las Peñas Cia. Ltda.,Mayorista,Babahoyo,Babahoyo,V08,Contado 2%,6.1%,05/07/2019,15000
+C0190,0959276529001,Comercial Las Orquideas Cia. Ltda.,Mayorista,Quevedo,Quevedo,V08,Credito 45 dias,7.7%,08/01/2021,15000
+C0191,0918290965001,Mayorista El Triunfo Cia. Ltda.,MAYORISTA,GYE NORTE,Guayaquil,V01,Contado 2%,6.9%,09/06/2019,15000
+C0192,0951361006001,Distribuidora San Pedro Cia. Ltda.,MAYORISTA,Milagro,Milagro,V06,Contado 2%,5.7%,10/06/2021,15000
+C0193,0966979421001,Mayorista San Pedro Cia. Ltda.,Mayorista,GYE SUR,Guayaquil,V03,Contado 2%,7.0%,24/01/2023,15000
+C0194,0952365065001,Comercial La Favorita Cia. Ltda. 2,Mayorista,Quevedo,Quevedo,V08,Credito 30 dias,5.9%,22/11/2022,15000
+C0195,0965100960001,Mayorista Don Lucho Cia. Ltda. 2,Mayorista,GYE SUR,Guayaquil,V05,Credito 30 dias,7.5%,17/05/2023,15000
+C0196,0982330873001,Supermercados Los Ceibos S.A.,Cadena regional,Guayaquil Sur,Guayaquil,V05,Credito 30 dias,6.2%,28/12/2021,40000
+C0197,0980625502001,Supermercados La Fortuna S.A.,Cadena regional,Santa Elena,Santa Elena,V07,Contado 2%,6.4%,03/07/2022,40000
+C0198,0920739418001,Comisariato San Pedro S.A.,Cadena regional,Samborondon,Samborondon,V02,Contado 2%,6.5%,17/02/2019,40000
+C0199,0931956728001,Supermercados Virgen del Cisne S.A.,Cadena regional,Quevedo,Quevedo,V08,Credito 30 dias,8.8%,29/02/2024,40000
+C0200,0992821755001,Supermercados El Ahorro S.A.,Cadena,Quevedo,Quevedo,V08,Contado 2%,6.2%,26/12/2019,40000
+C0201,0967049262001,Supermercados Mi Barrio S.A.,Cadena regional,Quevedo,Quevedo,V08,Credito 45 dias,8.9%,21/07/2023,40000
+C0202,0921649002001,Megatiendas El Guayacan S.A.,Cadena regional,Centro,Guayaquil,V02,Credito 30 dias,8.3%,10/03/2022,40000
+C0203,0977134792001,Megatiendas La Bahia S.A.,Cadena,Samborondón,Samborondon,V02,Contado 2%,6.4%,02/12/2022,40000
+C0204,0963882733001,Supermercados El Sol S.A.,Cadena,Babahoyo,Babahoyo,V08,Credito 45 dias,6.8%,25/02/2021,40000
+C0205,0991885213001,Cadena El Ahorro S.A.,Cadena regional,Quevedo,Quevedo,V08,Credito 45 dias,6.2%,27/05/2021,40000
+C0206,0984040012001,Catering El Paisa,Institucional,Babahoyo,Babahoyo,V08,Credito 45 dias,3.1%,13/02/2021,3000
+C0207,0931896444001,Hotel El Manaba,HORECA,Milagro,Milagro,V06,Credito 45 dias,3.6%,28/01/2024,3000
+C0208,0992188662001,Comedor El Progreso,Institucional,Guayaquil Sur,Guayaquil,V05,Credito 30 dias,3.7%,05/05/2021,3000
+C0209,0935344884001,Hotel El Progreso,Institucional,Duran,Duran,V04,Contado 2%,4.9%,07/01/2021,3000
+C0210,0955081733001,Comedor Brisas del Mar,Institucional,GYE SUR,Guayaquil,V05,Credito 30 dias,4.5%,13/07/2021,3000
+C0211,0948697586001,Restaurante San Pedro,HORECA,Daule,Daule,V04,Credito 30 dias,3.0%,28/12/2020,3000
+C0212,0968873661001,Hotel Doña Rosa,HORECA,Daule,Daule,V04,Contado 2%,3.2%,11/12/2023,3000
+C0213,0935317713001,Hotel Las Orquideas,HORECA,Babahoyo,Babahoyo,V08,Credito 30 dias,4.8%,27/10/2019,3000
+C0214,0910842933001,Restaurante El Manaba,Institucional,GYE NORTE,Guayaquil,V01,Credito 30 dias,4.2%,29/03/2021,3000
+C0215,0998557613001,Comedor Los Andes,Institucional,Guayaquil Sur,Guayaquil,V03,Contado 2%,3.2%,28/07/2020,3000
+C0216,0965272208001,Comedor La Merced,HORECA,Babahoyo,Babahoyo,V08,Credito 30 dias,4.4%,15/12/2022,3000
+C0217,0957938657001,Restaurante La Alborada,HORECA,Quevedo,Quevedo,V08,Contado 2%,3.4%,08/11/2020,3000
+C0218,0951028982001,Restaurante Santa Maria,HORECA,Guayaquil Sur,Guayaquil,V05,Credito 45 dias,3.4%,06/06/2022,3000
+C0219,0985869602001,Catering El Manaba,HORECA,Milagro,Milagro,V06,Credito 30 dias,4.8%,10/05/2023,3000
+C0220,0935106851001,Comedor El Guayacan,Institucional,Guayaquil Centro,Guayaquil,V02,Credito 30 dias,3.8%,05/12/2022,3000
+C0221,0965786000001,TIENDA SAN PEDRO,MINIMARKET,Samborondón,Samborondon,V02,Contado 2%,2.3%,10/02/2020,2500
+C0222,0945775793001,MINIMARKET CRISTO REY,tienda barrio,GYE SUR,Guayaquil,V05,Contado 2%,0.5%,15/11/2022,500
+C0223,0914884248001,COMERCIAL EL SOL,Tienda de barrio,Samborondón,Samborondon,V02,Contado,0.1%,24/10/2019,500
